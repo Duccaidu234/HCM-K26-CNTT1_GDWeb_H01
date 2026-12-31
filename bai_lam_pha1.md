@@ -3,7 +3,7 @@
 - **Mã đề:** 02
 - **Họ tên:** Trần Kim ĐỨc
 - **Lớp:** HCM_KS26_CNTT1
-- **Link repository:**
+- **Link repository:** https://github.com/Duccaidu234/HCM-K26-CNTT1_GDWeb_H01.git
 - **Hệ điều hành (Windows/macOS):** Windows
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
